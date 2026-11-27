@@ -13,7 +13,48 @@ An end-to-end deep learning pipeline that classifies 28×28 greyscale clothing i
 ## Results
 
 <!-- RESULTS:START -->
-_No results yet. Run the training script to fill in this section._
+| Model | Parameters | Epochs | Best val. accuracy | Test accuracy | Test macro F1 |
+|---|---:|---:|---:|---:|---:|
+| MLP baseline | 235,146 | 12 | 87.58% | 86.87% | 0.8682 |
+| CNN | 468,010 | 12 | 93.67% | 93.07% | 0.9307 |
+
+### MLP baseline per-class results
+
+| Class | Precision | Recall | F1 |
+|---|---:|---:|---:|
+| T-shirt/top | 0.818 | 0.800 | 0.809 |
+| Trouser | 0.990 | 0.973 | 0.981 |
+| Pullover | 0.769 | 0.775 | 0.772 |
+| Dress | 0.861 | 0.899 | 0.880 |
+| Coat | 0.773 | 0.794 | 0.783 |
+| Sandal | 0.961 | 0.945 | 0.953 |
+| Shirt | 0.667 | 0.630 | 0.648 |
+| Sneaker | 0.927 | 0.944 | 0.936 |
+| Bag | 0.966 | 0.973 | 0.970 |
+| Ankle boot | 0.947 | 0.954 | 0.951 |
+
+![MLP baseline training curves](results/mlp/curves.png)
+
+![MLP baseline confusion matrix](results/mlp/confusion_matrix.png)
+
+### CNN per-class results
+
+| Class | Precision | Recall | F1 |
+|---|---:|---:|---:|
+| T-shirt/top | 0.891 | 0.882 | 0.886 |
+| Trouser | 0.995 | 0.986 | 0.990 |
+| Pullover | 0.920 | 0.900 | 0.910 |
+| Dress | 0.925 | 0.928 | 0.927 |
+| Coat | 0.871 | 0.919 | 0.894 |
+| Sandal | 0.988 | 0.984 | 0.986 |
+| Shirt | 0.786 | 0.774 | 0.780 |
+| Sneaker | 0.961 | 0.980 | 0.970 |
+| Bag | 0.993 | 0.988 | 0.990 |
+| Ankle boot | 0.979 | 0.966 | 0.972 |
+
+![CNN training curves](results/cnn/curves.png)
+
+![CNN confusion matrix](results/cnn/confusion_matrix.png)
 <!-- RESULTS:END -->
 
 ## Dataset

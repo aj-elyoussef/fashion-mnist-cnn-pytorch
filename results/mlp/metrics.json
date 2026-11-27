@@ -1,0 +1,77 @@
+{
+  "model": "mlp",
+  "parameters": 235146,
+  "epochs": 12,
+  "batch_size": 128,
+  "peak_learning_rate": 0.003,
+  "seed": 42,
+  "device": "cpu",
+  "python": "3.12.16",
+  "torch": "2.15.0+cpu",
+  "best_val_accuracy": 0.8758333333333334,
+  "test_loss": 0.3540859855175018,
+  "test_accuracy": 0.8687,
+  "test_macro_f1": 0.868199823463091,
+  "per_class": [
+    {
+      "name": "T-shirt/top",
+      "precision": 0.8179959100204499,
+      "recall": 0.8,
+      "f1": 0.8088978766430738
+    },
+    {
+      "name": "Trouser",
+      "precision": 0.9898270600203459,
+      "recall": 0.973,
+      "f1": 0.9813414019162885
+    },
+    {
+      "name": "Pullover",
+      "precision": 0.7688492063492064,
+      "recall": 0.775,
+      "f1": 0.7719123505976097
+    },
+    {
+      "name": "Dress",
+      "precision": 0.8611111111111112,
+      "recall": 0.899,
+      "f1": 0.8796477495107632
+    },
+    {
+      "name": "Coat",
+      "precision": 0.7731256085686465,
+      "recall": 0.794,
+      "f1": 0.7834237789837198
+    },
+    {
+      "name": "Sandal",
+      "precision": 0.9613428280773143,
+      "recall": 0.945,
+      "f1": 0.9531013615733737
+    },
+    {
+      "name": "Shirt",
+      "precision": 0.6666666666666666,
+      "recall": 0.63,
+      "f1": 0.6478149100257069
+    },
+    {
+      "name": "Sneaker",
+      "precision": 0.9273084479371316,
+      "recall": 0.944,
+      "f1": 0.9355797819623389
+    },
+    {
+      "name": "Bag",
+      "precision": 0.9662363455809335,
+      "recall": 0.973,
+      "f1": 0.9696063776781266
+    },
+    {
+      "name": "Ankle boot",
+      "precision": 0.9473684210526315,
+      "recall": 0.954,
+      "f1": 0.9506726457399103
+    }
+  ]
+}
